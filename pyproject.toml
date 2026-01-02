@@ -1,0 +1,15 @@
+[project]
+name = "mycamera"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "mthkunze"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["opencv-python==4.12.0.88", "imutils==0.5.4", "face-recognition==1.3.0", "pyttsx3==2.99", "pulsectl==24.12.0", "pillow==11.3.0", "audio==1.5.0", "logfile==1.2.0", "python-json-logger==2.0.7", "fiftyone"]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
